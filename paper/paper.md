@@ -11,9 +11,9 @@ tags:
 authors:
   - name: Chisom K. Okwaraojimadu
     orcid: 0000-0003-3339-4002
-    corresponding: true
     affiliation: 1
   - name: Justin Ezekiel
+    corresponding: true
     affiliation: 1
 affiliations:
   - name: Department of Earth, Energy, and Environment, University of Calgary, Calgary, Alberta, Canada
@@ -46,7 +46,9 @@ ordinary 64-bit desktop and laptop hardware where a whole-file read would
 exhaust available memory. A built-in audit stage reports simulations that were
 never run, runs flagged by row count, and, using the intended project duration
 read from each case's CMG input deck, runs that stopped before reaching the end
-of the project.
+of the project. The workflow is summarised in \autoref{fig:workflow}.
+
+![Comparison of the manual CMG Results export workflow with the automated `SR3-Extract` workflow.\label{fig:workflow}](workflow.png)
 
 # Statement of need
 
